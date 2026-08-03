@@ -63,6 +63,17 @@ export const projects = [
     live: true,
     color: "#6c63ff",
   },
+  {
+    name: "Wedreel",
+    tagline: "Wedding Website & Guest Photo Sharing",
+    description:
+      "A wedding website featuring event invitations and details, where guests can upload and share photos from the events. Built with React and Vite.",
+    tech: ["React", "Vite"],
+    github: null,
+    demo: "https://wedreel.vercel.app",
+    live: true,
+    color: "#6c63ff",
+  },
 ];
 
 export const experience = [
